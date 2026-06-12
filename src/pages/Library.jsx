@@ -1,6 +1,6 @@
 import { useState } from "react";
-import SearchBar from "../components/SearchBar";
-import ResourceCard from "../components/ResourceCard";
+import SearchBar from "../Components/SearchBar";
+import ResourceCard from "../Components/ResourceCard";
 
 function Library({
   resources,
