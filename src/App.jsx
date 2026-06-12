@@ -5,7 +5,7 @@ import Library from "./pages/Library";
 import AddResource from "./pages/AddResource";
 import About from "./pages/About";
 import Cart from "./pages/Cart";
-import Footer from "./components/Footer";
+import Footer from "./Components/Footer";
 
 function App() {
   const [page, setPage] = useState("home");
